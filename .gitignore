@@ -28,3 +28,20 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Sensitive configuration
+.env
+.env.*
+local.properties
+gradle.properties
+*.jks
+*.keystore
+
+# Generated files
+node_modules/
+.gradle/
+build/
+.idea/
+.DS_Store
+*.apk
+*.aab
